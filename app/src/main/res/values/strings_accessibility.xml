@@ -1,0 +1,36 @@
+<!-- What a screen reader says where the screen shows a symbol, an icon or a layout. -->
+<resources>
+    <!-- The switch between the two versions -->
+    <string name="more_options">More options</string>
+    <string name="accessibility_switch">Accessibility</string>
+
+    <!-- Title of the window, spoken when the app opens -->
+    <string name="accessibility_app_name_welcome">Welcome to the Weathering Heights app.</string>
+
+    <!-- Labels of icon buttons -->
+    <string name="spoken_search">Search and select a city</string>
+    <string name="spoken_back">Back</string>
+    <string name="spoken_clear">Clear the search text</string>
+
+    <!-- Actions: "double tap to …" and the actions menu -->
+    <string name="spoken_show_weather">show the weather</string>
+    <string name="spoken_delete">Delete</string>
+    <string name="spoken_undo">Undo deleting %1$s</string>
+
+    <!-- Temperatures. Screen readers skip the minus sign in "-3", so it is a word. -->
+    <plurals name="spoken_celsius">
+        <item quantity="one">%1$d degree celsius</item>
+        <item quantity="other">%1$d degrees celsius</item>
+    </plurals>
+    <plurals name="spoken_fahrenheit">
+        <item quantity="one">%1$d degree fahrenheit</item>
+        <item quantity="other">%1$d degrees fahrenheit</item>
+    </plurals>
+    <string name="spoken_minus">minus %1$s</string>
+
+    <!-- "In Sydney, Australia, it is 21 degrees celsius, clear sky." -->
+    <string name="spoken_weather">In %1$s, it is %2$s, %3$s.</string>
+    <!-- "Monday, light rain, with a low of 12 degrees celsius and a high of 21 degrees celsius." -->
+    <string name="spoken_day">%1$s, %2$s, with a low of %3$s and a high of %4$s.</string>
+    <string name="spoken_loading">Loading the weather for %1$s.</string>
+</resources>

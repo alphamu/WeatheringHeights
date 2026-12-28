@@ -1,0 +1,4 @@
+<resources>
+    <!-- Only visible until the first frame of Compose. -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
