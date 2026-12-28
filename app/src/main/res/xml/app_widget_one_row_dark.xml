@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- updatePeriodMillis is 0 because WidgetWorker does the updates. -->
 <appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
-    android:initialLayout="@layout/view_weather_layout"
-    android:minHeight="56dp"
-    android:minResizeHeight="48dp"
-    android:minResizeWidth="48dp"
-    android:minWidth="@dimen/card_width"
+    android:initialLayout="@layout/widget_weather"
+    android:minWidth="250dp"
+    android:minHeight="40dp"
+    android:minResizeWidth="180dp"
+    android:minResizeHeight="40dp"
     android:previewImage="@drawable/widget_one_line_black_text"
-    android:resizeMode="vertical"
-    android:updatePeriodMillis="3600000"
-    android:widgetCategory="keyguard|home_screen" />
+    android:resizeMode="horizontal|vertical"
+    android:targetCellWidth="4"
+    android:targetCellHeight="1"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />
